@@ -1,0 +1,6 @@
+{
+  "name": "AutoFlow",
+  "description": "ระบบจัดการเวิร์กโฟลว์อัตโนมัติ (Automated Workflow Manager) รองรับ Webhooks, AI Step ด้วย Gemini, แจ้งเตือนผ่าน Line และจำลองโพสต์ขึ้น Facebook/TikTok",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "acc-fb-1",
+    "platform": "facebook",
+    "name": "AI Insights Thailand (Facebook Page)",
+    "username": "AI Insights Thailand",
+    "avatarUrl": "https://images.unsplash.com/photo-1614741118887-7a4ee193a5fa?w=150&auto=format&fit=crop&q=60",
+    "connectedAt": "2026-07-01T12:00:00Z",
+    "credentials": {
+      "pageId": "1234567890",
+      "accessToken": "EAAxx...mock_fb_token",
+      "customNote": "เชื่อมต่ออย่างเป็นทางการสำหรับการอัปเดตเพจความรู้รายวัน"
+    }
+  },
+  {
+    "id": "acc-tt-1",
+    "platform": "tiktok",
+    "name": "AI Autoflow Creator (TikTok)",
+    "username": "@ai.autoflow.creator",
+    "avatarUrl": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=150&auto=format&fit=crop&q=60",
+    "connectedAt": "2026-07-02T15:30:00Z",
+    "credentials": {
+      "clientKey": "tt_app_key_8849",
+      "refreshToken": "tt_refresh_xyz123",
+      "customNote": "บัญชีหลักสำหรับแชร์สคริปต์วิดีโอสั้นและคลิปสร้างสรรค์"
+    }
+  },
+  {
+    "id": "acc-yt-1",
+    "platform": "youtube",
+    "name": "AutoFlow Automation TV (YouTube)",
+    "username": "@autoflow.tv",
+    "avatarUrl": "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=150&auto=format&fit=crop&q=60",
+    "connectedAt": "2026-07-03T01:15:00Z",
+    "credentials": {
+      "channelId": "UC-mainchannel99",
+      "accessToken": "ya29.a0AfH6S...mock_google_token",
+      "customNote": "ช่องทีวีสำหรับการไลฟ์สดสตรีมและอัปโหลดวิดีโอขนาดยาว"
+    }
+  }
+]
